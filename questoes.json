@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "ano": 2022,
+    "area": "Matemática",
+    "pergunta": "Qual é o valor de x na equação 2x + 6 = 14?",
+    "alternativas": ["2", "3", "4", "5", "8"],
+    "correta": 2
+  },
+  {
+    "id": 2,
+    "ano": 2022,
+    "area": "Biologia",
+    "pergunta": "As mitocôndrias têm como principal função:",
+    "alternativas": [
+      "Armazenar DNA",
+      "Realizar respiração celular",
+      "Produzir anticorpos",
+      "Sintetizar proteínas",
+      "Controlar divisão celular"
+    ],
+    "correta": 1
+  }
+]
